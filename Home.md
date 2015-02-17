@@ -20,8 +20,7 @@ http://gundam.wikia.com/wiki/GNR-101A_GN_Archer
 
 ## Adding Maya Bullet to pyCharm
 1. take mayabullet from /Applications/Autodesk/maya2014/Maya.app/Contents/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/maya/app  
-
-and place to /Applications/Autodesk/maya2014/devkit/plug-ins/
+    and place to /Applications/Autodesk/maya2014/devkit/plug-ins/
 
 2.  Now go to default interpreter in pyCharm , add the path /Applications/Autodesk/maya2014/devkit/plug-ins/
 
