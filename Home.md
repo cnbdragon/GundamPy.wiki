@@ -18,6 +18,8 @@ http://gundam.wikia.com/wiki/GNY-0042-874_Gundam_Artemie
 
 http://gundam.wikia.com/wiki/GNR-101A_GN_Archer
 
+
+## we didn't get to using bullet and are not sure that this is the correct steps, but we will leave it here for future reference and updating when we get a chance to work on bullet
 ## Adding Maya Bullet to pyCharm
 1. take mayabullet from /Applications/Autodesk/maya2014/Maya.app/Contents/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/maya/app  
     and place to /Applications/Autodesk/maya2014/devkit/plug-ins/
